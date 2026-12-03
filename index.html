@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bitcoin News – Minimal Daily Aggregator | bitcoincryptocurrency.org</title>
 <meta name="description" content="Clean, minimal Bitcoin and cryptocurrency news aggregator. Top stories updated every 4 hours. Pro-Bitcoin headlines with direct links to original articles.">
 <!-- Google tag (gtag.js) -->
@@ -14,69 +14,158 @@
 </script>
 <style>
   body {
-    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
     background: #fff;
     color: #000;
-    margin: 0;
-    padding: 20px;
-    line-height: 1.4;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-size: 16px;
+    line-height: 1.45;
   }
-  .header {
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 20px 16px 48px;
+  }
+  header {
     text-align: center;
     border-bottom: 2px solid #000;
-    padding-bottom: 10px;
-    margin-bottom: 20px;
+    padding-bottom: 14px;
+    margin-bottom: 22px;
   }
-  .header h1 {
+  h1 {
     margin: 0;
-    font-size: 28px;
-    letter-spacing: 1px;
+    font-size: clamp(1.75rem, 5vw, 2.4rem);
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
   }
-  .header p {
-    margin: 5px 0 0;
-    font-size: 14px;
-    color: #333;
+  .domain {
+    margin: 6px 0 0;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
   }
   .updated {
+    margin: 8px 0 0;
+    font-size: 0.8rem;
+    color: #333;
+  }
+  .lead {
     text-align: center;
-    font-size: 12px;
-    color: #666;
-    margin-bottom: 30px;
+    margin: 0 0 28px;
   }
-  .stories {
-    max-width: 700px;
-    margin: 0 auto;
-  }
-  .story {
-    margin-bottom: 18px;
-  }
-  a {
-    color: black;
-    text-decoration: none;
-    font-size: 16px;
-  }
-  a:hover {
+  .lead a {
+    color: #c00;
+    font-size: clamp(1.35rem, 3.8vw, 1.85rem);
+    font-weight: 700;
+    line-height: 1.25;
     text-decoration: underline;
   }
-  .footer {
-    text-align: center;
-    margin-top: 40px;
-    font-size: 12px;
-    color: #666;
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  li {
+    margin: 0 0 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #ddd;
+  }
+  li a {
+    color: #000;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: underline;
+  }
+  li a:visited {
+    color: #333;
+  }
+  .earlier {
+    margin: 28px 0 16px;
+    padding-top: 16px;
+    border-top: 2px solid #000;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #333;
   }
 </style>
 </head>
 <body>
-<div class="header">
-  <h1>BITCOIN CRYPTOCURRENCY</h1>
-  <p>bitcoincryptocurrency.org — Updated [timestamp]</p>
-</div>
-<div class="updated">Last updated: [timestamp]</div>
-<div class="stories">
-  <!-- curated black-text linked headlines -->
-</div>
-<div class="footer">
-  <p><a href="privacy.html">Privacy Policy</a></p>
-</div>
+  <div class="wrap">
+    <header>
+      <h1>BITCOIN CRYPTOCURRENCY</h1>
+      <p class="domain">bitcoincryptocurrency.org</p>
+      <p class="updated">Updated Wednesday, December 2, 2026, 10:19 PM ET</p>
+    </header>
+
+    <p class="lead">
+      <a href="https://bitcoinmagazine.com/news/white-house-nsa-ai-cryptography-not-threat" target="_blank" rel="noopener">White House and NSA: AI Isn't an Immediate Threat to Cryptography</a>
+    </p>
+
+    <ul>
+      <li><a href="https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts" target="_blank" rel="noopener">The Record ETF Exodus Isn't What It Looks Like, Analysts Say</a></li>
+      <li><a href="https://x.com/BitcoinMagazine/status/2128255521128157379" target="_blank" rel="noopener">El Salvador Adds Another Bitcoin to Its Strategic Reserve — Now 7,853 BTC</a></li>
+      <li><a href="https://bitcoinmagazine.com/news/metaplanet-launches-superplanet-nasdaq" target="_blank" rel="noopener">Metaplanet's Superplanet Lists on Nasdaq Thursday — 2,155 Bitcoin on the Books</a></li>
+      <li><a href="https://www.youtube.com/shorts/7Cc7iPbj1LQ" target="_blank" rel="noopener">Dollar Debasement Is Bitcoin's Macro Tailwind Heading Into 2027</a></li>
+      <li><a href="https://bitcoinmagazine.com/news/malaysia-bitcoin-etf-debut-thin-trading" target="_blank" rel="noopener">Malaysia's First Bitcoin ETF Debuts Up 2.4% — On Thin Trading</a></li>
+      <li><a href="https://x.com/BitcoinMagazine/status/2127839114313511285" target="_blank" rel="noopener">Strategy Bought More Bitcoin in November Than Miners Produced</a></li>
+      <li><a href="https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514" target="_blank" rel="noopener">GoMining Buys Its First U.S. Bitcoin Mine — $7 Million in Texas</a></li>
+      <li><a href="https://www.youtube.com/shorts/vLjAfMULRvA" target="_blank" rel="noopener">Standard Chartered: Just the Beginning for Bitcoin ETFs</a></li>
+      <li><a href="https://bitcoinmagazine.com/news/sbi-vc-trade-bitcoin-backed-yen-loans" target="_blank" rel="noopener">Japan's SBI to Offer Bitcoin-Backed Yen Loans Next Year</a></li>
+      <li><a href="https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95" target="_blank" rel="noopener">Fireblocks Claims a 95% Cut in Quantum-Safe Bitcoin Costs</a></li>
+      <li><a href="https://x.com/BitcoinMagazine/status/2127784793626513549" target="_blank" rel="noopener">Grayscale's Bitcoin ETF Set to Start Trading in Abu Dhabi on December 9</a></li>
+      <li><a href="https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street" target="_blank" rel="noopener">SBI-Backed B2C2 Wins a New York Crypto License</a></li>
+      <li><a href="https://www.youtube.com/shorts/TO3CCP06jio" target="_blank" rel="noopener">Bitcoin's 401(k) Door Could Unlock Money Unlike Anything We've Seen</a></li>
+      <li><a href="https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029" target="_blank" rel="noopener">South Korea Pushes the Crypto Tax Back to 2029</a></li>
+      <li><a href="https://www.newsbtc.com/bitcoin-mining/nip-group-bitcoin-mining-79-million-shares/" target="_blank" rel="noopener">NIP Group Issues 79.5 Million Shares to Expand Bitcoin Mining</a></li>
+      <li><a href="https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531" target="_blank" rel="noopener">CryptoQuant: Bitcoin Could Fall Toward $50,000 If Demand Stays Weak</a></li>
+      <li><a href="https://bitcoinmagazine.com/markets/coinshares-2027-outlook-bitcoin" target="_blank" rel="noopener">CoinShares: Bitcoin Stuck Between $60K and $90K Until Inflation Eases</a></li>
+      <li><a href="https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms" target="_blank" rel="noopener">Bitcoin Slips Below $60K as Extreme Fear Persists — and a Fed Hike Looms</a></li>
+    </ul>
+
+    <p class="earlier">Earlier Headlines</p>
+    <ul>
+      <li><a href="https://bitcoinmagazine.com/videos/redstones-marcin-kazmierczak-wall-st-moving-on-chain-starts-with-bitcoin" target="_blank" rel="noopener">Wall Street's On-Chain Shift Starts With Bitcoin, Redstone Exec Says</a></li>
+      <li><a href="https://bitcoinmagazine.com/videos/bitgos-ben-choy-gulf-money-very-serious-about-leading-bitcoin-digital-assets" target="_blank" rel="noopener">Gulf Money Is 'Very Serious' About Leading Bitcoin and Digital Assets, BitGo's Choy Says</a></li>
+      <li><a href="https://bitcoinmagazine.com/videos/fundstrats-sean-farrell-btc-market-outlook-i-dont-want-to-be-a-late-bear" target="_blank" rel="noopener">Fundstrat's Farrell: 'I Don't Want to Be a Late Bear'</a></li>
+      <li><a href="https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324" target="_blank" rel="noopener">Senate Panel Advances Trump's SEC Nominees to a Full Vote</a></li>
+      <li><a href="https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant" target="_blank" rel="noopener">Bitcoin Spot Volume Surged as Much as 46% in November</a></li>
+      <li><a href="https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung" target="_blank" rel="noopener">Bitcoin Just Hit the Level to Go Long Again, Kaizen's Jung Says</a></li>
+      <li><a href="https://bitcoinmagazine.com/news/congress-bill-bitcoin-miners-grid-costs" target="_blank" rel="noopener">Congress Sends Trump a Bill Making Bitcoin Miners and Data Centers Pay Their Grid Costs</a></li>
+      <li><a href="https://decrypt.co/384439/clock-ticking-trump-sec-picks-cement-crypto-rules" target="_blank" rel="noopener">The Clock Is Ticking on Trump's SEC Picks That Could Cement Crypto's Rules</a></li>
+      <li><a href="https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing" target="_blank" rel="noopener">FalconX Weighs a Capital Raise Ahead of a Possible U.S. Listing</a></li>
+      <li><a href="https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status" target="_blank" rel="noopener">Crypto Companies Are Racing for National Bank Status</a></li>
+      <li><a href="https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510" target="_blank" rel="noopener">Alpaca Wins FINRA Approval to Custody and Clear Tokenized Stocks</a></li>
+      <li><a href="https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026" target="_blank" rel="noopener">At Least One in Five French Adults Has Tried Crypto, Regulator Finds</a></li>
+      <li><a href="https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45" target="_blank" rel="noopener">Stablecoin Supply Is Flat — But Payments Are Up 45%</a></li>
+      <li><a href="https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider" target="_blank" rel="noopener">WisdomTree Wins U.K. Approval as a Registered Crypto Provider</a></li>
+      <li><a href="https://www.theblock.co/news/business/2026-12-01-bitcoin-miner-hut-8-signs-7-2-billion-data-center-lease-frontier-lab-18-years-448243" target="_blank" rel="noopener">Hut 8 Signs an 18-Year, $7.2 Billion Data Center Lease With a Frontier AI Lab; Stock Jumps 12%</a></li>
+      <li><a href="https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt" target="_blank" rel="noopener">Russia's Sberbank Rolls Out Crypto Wallets</a></li>
+      <li><a href="https://decrypt.co/384297/bitcoin-looks-like-a-market-near-a-bottom-as-it-reclaims-61k" target="_blank" rel="noopener">Bitcoin 'Looks Like a Market Near a Bottom' After Reclaiming $61K</a></li>
+      <li><a href="https://www.theblock.co/news/regulation/2026-12-01-democrats-horsford-gottheimer-reviving-clarity-act-2027-448271" target="_blank" rel="noopener">Two House Democrats See a Path to Revive the Clarity Act in 2027</a></li>
+      <li><a href="https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange" target="_blank" rel="noopener">Frozen USD1 From the Binance Hack Is Back at the Exchange</a></li>
+      <li><a href="https://bitcoinmagazine.com/news/binance-court-order-bitcoin-hackers" target="_blank" rel="noopener">Binance Serves Hackers a Court Order — Through 23,444 Tiny Payments</a></li>
+      <li><a href="https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534" target="_blank" rel="noopener">NSA Urges a Faster Post-Quantum Shift as Crypto Weighs Anthropic's Research</a></li>
+      <li><a href="https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan" target="_blank" rel="noopener">What If AI Breaks Bitcoin's SHA-256? Satoshi Had a Plan</a></li>
+      <li><a href="https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed" target="_blank" rel="noopener">Why Coinbase Took Its Stablecoin Rewards Case to the Fed</a></li>
+      <li><a href="https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation" target="_blank" rel="noopener">New CFTC Picks, Old Hurdles: Can Bipartisan Leadership Deliver for Crypto?</a></li>
+      <li><a href="https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630" target="_blank" rel="noopener">Tether's $20 Billion-Plus Portfolio: CEO Ardoino on What's Next</a></li>
+      <li><a href="https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317" target="_blank" rel="noopener">Coinbase, Bitget and Others: Keep Testing Crypto's Defenses After Anthropic's Quantum Research</a></li>
+      <li><a href="https://bitcoinmagazine.com/news/moscow-exchange-bitcoin-trading-opens" target="_blank" rel="noopener">Russia's First Bitcoin Trading Opens on the Moscow Exchange</a></li>
+      <li><a href="https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack" target="_blank" rel="noopener">Judge Backs a Six-Week Deadline to Return Crypto From the Binance Hack</a></li>
+      <li><a href="https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream" target="_blank" rel="noopener">Blockstream Researcher Expects a Quantum-Safe Bitcoin Proposal in 2027</a></li>
+      <li><a href="https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open" target="_blank" rel="noopener">Binance CEO Apologizes for the $6.3 Billion North Korea Hack — No Timeline on a Safety Fund</a></li>
+      <li><a href="https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams" target="_blank" rel="noopener">FBI Warns Fake European VCs Are Luring U.S. Startups Into Crypto Scams</a></li>
+      <li><a href="https://bitcoinmagazine.com/news/south-korea-bitcoin-transfers-personal" target="_blank" rel="noopener">South Korea Starts Tracking Bitcoin Sent to Personal Wallets Thursday</a></li>
+      <li><a href="https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress" target="_blank" rel="noopener">OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress</a></li>
+      <li><a href="https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003" target="_blank" rel="noopener">FDIC Chair: Insurance Fund Shouldn't Cover Failed Stablecoin-Issuing Banks</a></li>
+      <li><a href="https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date" target="_blank" rel="noopener">Fed's Bowman Warns Stablecoin Rules May Miss the GENIUS Act Start Date</a></li>
+      <li><a href="https://www.theblock.co/news/business/2026-12-02-stonex-raises-hut-8-price-target-183-on-7-2-billion-ai-data-center-lease-449025" target="_blank" rel="noopener">StoneX Raises Hut 8's Price Target to $183 After Its $7.2 Billion Lease</a></li>
+      <li><a href="https://www.newsbtc.com/bitcoin-news/bitcoin-401k-retirement-demand/" target="_blank" rel="noopener">A 1% Shift Into Bitcoin 401(k)s Could Put $108 Billion in Play</a></li>
+    </ul>
+  </div>
+
+  <div style="text-align: center; margin-top: 40px; font-size: 12px; color: #666;">
+    <a href="/privacy.html" style="color: #000; text-decoration: none;">Privacy Policy</a>
+  </div>
 </body>
 </html>
